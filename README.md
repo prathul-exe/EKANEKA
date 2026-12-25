@@ -1,12 +1,42 @@
 # EKANEKA
-ESP32-C3 based Smart Universal Remote and Adaptive Home Automation System
 
-## Project structure
+ESP32-C3 based Smart Universal Remote and Adaptive Home Automation System.
 
-- `firmware/` — ESP32-C3 firmware and PlatformIO configuration
+## Project Structure
+
+```text
+ekaneka/
+├── firmware/
+│   ├── ekaneka.ino
+│   ├── config.h
+│   ├── ir_controller.h
+│   ├── ir_controller.cpp
+│   ├── sensor_manager.h
+│   ├── sensor_manager.cpp
+│   ├── automation.h
+│   ├── automation.cpp
+│   ├── scheduler.h
+│   └── scheduler.cpp
+├── mobile-app/
+├── hardware/
+│   ├── circuits/
+│   ├── wiring/
+│   └── components.md
+├── docs/
+│   ├── architecture.md
+│   └── roadmap.md
+├── tests/
+├── README.md
+├── LICENSE
+└── .gitignore
+```
+
+- `firmware/` — ESP32-C3 Arduino sketch (`ekaneka.ino`) and modular C++ controllers for IR, sensors, automation, and scheduling
 - `mobile-app/` — companion mobile application
-- `hardware/` — circuit designs, pin mapping, and component information
-- `docs/` — architecture and development roadmap
-- `tests/` — project tests
+- `hardware/` — circuit designs, wiring diagrams, and component inventory
+- `docs/` — system architecture and development roadmap
+- `tests/` — firmware and application tests
 
-Firmware is configured with PlatformIO in `firmware/platformio.ini`.
+## License
+
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
